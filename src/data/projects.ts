@@ -224,8 +224,8 @@ export const projects: Project[] = [
     outcome: "Reduces diesel generator dependency, provides stable hybrid energy supply with storage, and lowers operational fuel and maintenance costs.",
     categories: ["integrated", "storage", "solar-pv"],
     tone: "ocean",
-    image: "/images/zamani-resort-2.jpg",
-    imageAlt: "Park Hyatt Maldives Hadahaa solar PV and BESS system",
+    image: "/images/park-hyatt-maldives.webp",
+    imageAlt: "Aerial view of Park Hyatt Maldives Hadahaa island resort",
   },
   {
     slug: "uae-pavilion-expo",
